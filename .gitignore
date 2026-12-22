@@ -1,0 +1,14 @@
+# Réglages et données personnels
+config.json
+donnees/
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Éditeurs
+.vscode/
+.idea/
